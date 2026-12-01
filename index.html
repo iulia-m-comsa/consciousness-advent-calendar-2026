@@ -1,0 +1,1827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iulia's Consciousness Advent Calendar 2026</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22about:invalid#zPythonSafez viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌌</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #090d16;
+      --surface: #121826;
+      --surface-elevated: #1a2336;
+      --border: #26354a;
+      --border-glow: #3b5275;
+      
+      --ink: #f0f3f8;
+      --muted: #8fa0ba;
+      
+      --brand: #2563eb;
+      --accent-cyan: #06b6d4;
+      --accent-green: #10b981;
+      --accent-gold: #f59e0b;
+      --accent-purple: #8b5cf6;
+      --accent-red: #ef4444;
+      
+      --radius: 12px;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.4), 0 0 10px rgba(37, 99, 235, 0.1);
+      
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-serif: "EB Garamond", "Garamond", "Book Antiqua", "Palatino Linotype", "Palatino", serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font);
+      line-height: 1.6;
+      overflow-x: hidden;
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(37, 99, 235, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(124, 58, 237, 0.15) 0px, transparent 50%);
+      background-attachment: fixed;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(18, 24, 38, 0.8);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 1rem 2rem;
+    }
+
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo-area h1 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo-area p {
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .stats-bar {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .stat-badge {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.5rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .stat-label {
+      color: var(--muted);
+    }
+
+    .stat-value {
+      font-weight: 700;
+      color: var(--accent-cyan);
+    }
+
+    .controls-top {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn:hover {
+      background: var(--surface-elevated);
+      border-color: var(--border-glow);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--brand);
+      border-color: transparent;
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+      box-shadow: 0 0 12px rgba(37, 99, 235, 0.4);
+    }
+
+    /* Switch Style */
+    .switch-container {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      background: var(--surface);
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 40px;
+      height: 20px;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: var(--border);
+      transition: .3s;
+      border-radius: 34px;
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 14px;
+      width: 14px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: .3s;
+      border-radius: 50%;
+    }
+
+    input:checked + .slider {
+      background-color: var(--accent-cyan);
+    }
+
+    input:checked + .slider:before {
+      transform: translateX(20px);
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 900px) {
+      main {
+        grid-template-columns: 350px 1fr;
+      }
+    }
+
+    .intro-banner {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, rgba(18, 24, 38, 0.9), rgba(9, 13, 22, 0.9));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 2rem;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .intro-banner::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 150px;
+      height: 150px;
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .intro-banner h2 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+
+    .intro-banner p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Sidebar / Calendar Grid area */
+    .calendar-sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .sidebar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .sidebar-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.75rem;
+    }
+
+    .day-door {
+      aspect-ratio: 1;
+      background: linear-gradient(135deg, #182235, #111a28);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    .day-door::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .day-door:hover:not(.locked) {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(6, 182, 212, 0.2);
+      border-color: var(--border-glow);
+    }
+
+    .day-door.active-door {
+      background: linear-gradient(135deg, #1e3a8a, #0f172a);
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 15px rgba(6, 182, 212, 0.4);
+    }
+
+    .day-door.locked {
+      opacity: 0.5;
+      cursor: not-allowed;
+      background: #0f1420;
+    }
+
+    .day-door.correct {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(6, 78, 59, 0.2));
+      border-color: var(--accent-green);
+    }
+
+    .day-door.incorrect {
+      background: linear-gradient(135deg, rgba(239, 68, 68, 0.2), rgba(127, 29, 29, 0.2));
+      border-color: var(--accent-red);
+    }
+
+    .day-number {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .day-door.locked .day-number {
+      color: var(--muted);
+    }
+
+    .day-status-icon {
+      font-size: 0.75rem;
+      margin-top: 0.25rem;
+    }
+
+    /* Main Challenge Area */
+    .challenge-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .panel-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .panel-title h2 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      color: #fff;
+    }
+
+    .family-badge {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      background: rgba(37, 99, 235, 0.15);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(37, 99, 235, 0.3);
+      font-weight: 700;
+    }
+
+    /* Tabs for clues */
+    .clue-tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 0.75rem 1.5rem;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      position: relative;
+      transition: color 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--ink);
+    }
+
+    .tab-btn.active {
+      color: #fff;
+    }
+
+    .tab-btn.active::after {
+      content: "";
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--accent-cyan);
+    }
+
+    .clue-container {
+      min-height: 180px;
+      margin-bottom: 2rem;
+    }
+
+    .poem-clue {
+      font-family: var(--font);
+      font-size: 1.25rem;
+      font-style: italic;
+      line-height: 1.6;
+      color: #e2e8f0;
+      text-align: center;
+      padding: 2rem;
+      background: rgba(9, 13, 22, 0.4);
+      border-radius: 8px;
+      border: 1px solid rgba(38, 53, 74, 0.5);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      justify-content: center;
+    }
+
+    /* Terminal/Greentext design */
+    .greentext-clue {
+      font-family: "Courier New", Courier, monospace;
+      background: #050811;
+      border: 1px solid #10b98144;
+      border-radius: 8px;
+      padding: 1.5rem;
+      color: #10b981;
+      box-shadow: inset 0 0 10px rgba(16, 185, 129, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    .greentext-line {
+      white-space: pre-wrap;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 600px) {
+      .options-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .option-btn {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 1.25rem;
+      border-radius: var(--radius);
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 600;
+      text-align: left;
+      transition: all 0.2s ease;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      background: var(--surface-elevated);
+      border-color: var(--border-glow);
+      transform: translateY(-2px);
+    }
+
+    .option-btn:disabled {
+      cursor: not-allowed;
+    }
+
+    .option-btn.selected-correct {
+      background: rgba(16, 185, 129, 0.15);
+      border-color: var(--accent-green);
+      color: #34d399;
+      box-shadow: 0 0 15px rgba(16, 185, 129, 0.2);
+    }
+
+    .option-btn.selected-incorrect {
+      background: rgba(239, 68, 68, 0.15);
+      border-color: var(--accent-red);
+      color: #f87171;
+      box-shadow: 0 0 15px rgba(239, 68, 68, 0.2);
+    }
+
+    /* Explanation Card */
+    .explanation-card {
+      margin-top: 1.5rem;
+      background: rgba(37, 99, 235, 0.08);
+      border: 1px solid rgba(37, 99, 235, 0.2);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      display: none;
+    }
+
+    .explanation-card h4 {
+      color: var(--accent-cyan);
+      margin-bottom: 0.5rem;
+    }
+
+    .explanation-card p {
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .explanation-card .meta {
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      gap: 1rem;
+    }
+
+    /* Footer styling */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem;
+      background: #050811;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    /* Hidden element helper */
+    .hidden {
+      display: none !important;
+    }
+
+    /* Custom Modal styles */
+    .custom-modal-backdrop {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(5, 8, 17, 0.85);
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .custom-modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      max-width: 400px;
+      width: 90%;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      text-align: center;
+    }
+
+    .custom-modal-card h3 {
+      font-size: 1.25rem;
+      color: #fff;
+      margin-bottom: 0.75rem;
+    }
+
+    .custom-modal-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .custom-modal-actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+    }
+  </style>
+<style data-link-removed-style>a[data-link-removed],a[href*="zPythonSafez"]:not([onclick]){pointer-events:none!important;cursor:default!important;opacity:.6}</style></head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <div class="logo-area">
+        <h1>🌌 Iulia's Consciousness Advent Calendar 2026</h1>
+        <p>A 24-Day Philosophical Advent Countdown</p>
+      </div>
+      
+      <div class="stats-bar">
+        <div class="stat-badge">
+          <span class="stat-label">Unlocked:</span>
+          <span class="stat-value" id="stats-unlocked">1/24</span>
+        </div>
+        <div class="stat-badge">
+          <span class="stat-label">Accuracy:</span>
+          <span class="stat-value" id="stats-accuracy">0/0 (0%)</span>
+        </div>
+        <button class="btn" id="reset-progress-btn">Reset Grid</button>
+      </div>
+
+      <div class="controls-top">
+        <div class="switch-container" id="demo-mode-container">
+          <span class="switch-label">Demo Mode (internal only)</span>
+          <label class="switch">
+            <input type="checkbox" id="demo-mode-toggle">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="intro-banner">
+      <p>This interactive countdown game challenges you to explore the ultimate spectrum of mind-body solutions, distilled into 24 foundational paradigms. Click on any unlocked day to reveal the dual-clue riddles, test your conceptual knowledge, and wager your philosophical hypothesis!</p>
+    </div>
+
+    <!-- Left Column: Navigation & Grid -->
+    <div class="calendar-sidebar">
+      <div class="sidebar-card">
+        <h3>📅 Countdown Grid</h3>
+        <div class="calendar-grid" id="advent-grid">
+          <!-- JS will populate doors 1-24 -->
+        </div>
+      </div>
+
+      <div class="sidebar-card">
+        <h3>📖 About the Taxonomy</h3>
+        <p style="font-size: 0.85rem; color: var(--muted); margin-bottom: 0.75rem;">
+          The days track a progressive journey across the spectrum of mind-body solutions:
+        </p>
+        <ul style="list-style: none; font-size: 0.8rem; display: flex; flex-direction: column; gap: 0.4rem;">
+          <li>🔴 <b>Days 1–4:</b> Materialist & Reductive</li>
+          <li>🟢 <b>Days 5–8:</b> Non-Reductive & Embodied</li>
+          <li>🔵 <b>Days 9–12:</b> Systems Architectures</li>
+          <li>🟡 <b>Days 13–16:</b> Quantum, Field & Physics</li>
+          <li>🟣 <b>Days 17–20:</b> Dualisms & Panpsychisms</li>
+          <li>🌌 <b>Days 21–24:</b> Neutral Monisms & Idealisms</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right Column: Focus Challenge Card -->
+    <div class="challenge-panel">
+      <div class="panel-card" id="challenge-card">
+        <div class="panel-header">
+          <div class="panel-title">
+            <h2 id="active-day-heading">Select a day on the grid</h2>
+            <p style="font-size: 0.85rem; color: var(--muted); margin-top: 0.25rem;" id="active-day-family-outer">
+              Category: <span class="family-badge" id="active-day-family">N/A</span>
+            </p>
+          </div>
+          <div id="active-day-status-badge"></div>
+        </div>
+
+        <div id="clue-section-wrapper" class="hidden">
+          <div class="clue-tabs">
+            <button class="tab-btn active" id="tab-btn-poem">Poetic Riddle 📜</button>
+            <button class="tab-btn" id="tab-btn-greentext">Greentext 🟢</button>
+          </div>
+
+          <div class="clue-container">
+            <div class="poem-clue" id="poem-clue-box">
+              <!-- JS Populates -->
+            </div>
+            <div class="greentext-clue hidden" id="greentext-clue-box">
+              <!-- JS Populates -->
+            </div>
+          </div>
+
+          <p style="margin-bottom: 1rem; font-weight: 700; font-size: 0.9rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em;">
+            Make your ontological wager:
+          </p>
+          <div class="options-grid" id="options-box">
+            <!-- JS Populates 4 buttons -->
+          </div>
+
+          <div class="explanation-card" id="explanation-box">
+            <h4 id="explanation-status">Incorrect/Correct</h4>
+            <p id="explanation-text"></p>
+            <div class="meta">
+              <span id="explanation-key-proponents"></span>
+            </div>
+          </div>
+        </div>
+
+        <div id="empty-state-wrapper" style="text-align: center; padding: 4rem 2rem; color: var(--muted);">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">🌌</div>
+          <h3>No Day Selected</h3>
+          <p style="max-width: 320px; margin: 0.5rem auto 0 auto; font-size: 0.9rem;">
+            Select an unlocked day from the countdown grid to reveal its clues.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p style="margin: 0; line-height: 1.85;">Made by <a href="https://scholar.google.com/citations?hl=en&amp;user=wGfxg1YAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener" style="color: var(--accent-cyan); text-decoration: none;">Iulia Comșa</a> with Gemini<br><span style="font-size: 0.85rem;">Taxonomy distilled from <a href="https://loc.closertotruth.com/consciousness-theories" target="_blank" rel="noopener" style="color: var(--accent-cyan); text-decoration: none;">Landscapes of Consciousness</a></span></p>
+    </div>
+  </footer>
+
+  <!-- Custom Modal for Reset Confirmation -->
+  <div id="reset-modal" class="custom-modal-backdrop hidden">
+    <div class="custom-modal-card">
+      <h3>⚠️ Reset Progress?</h3>
+      <p>This will clear your completed answers and accuracy history, allowing you to start fresh from Day 1.</p>
+      <div class="custom-modal-actions">
+        <button class="btn btn-secondary" id="confirm-cancel-btn">Cancel</button>
+        <button class="btn btn-primary" id="confirm-ok-btn" style="background: var(--accent-red); border-color: transparent;">Reset Everything</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- PUZZLES TEXT DATASET                       -->
+  <!-- ========================================== -->
+  <script id="puzzles-data">
+    // Complete 24-Day Dataset containing the polished poem, witty 8-line greentext, adjacent options & deep explanation
+    const PUZZLES = [
+      {
+        day: 1,
+        position: "Type Identity Theory",
+        family: "Materialism (Philosophical)",
+        poem: [
+          "Search not for ghosts in hidden space,",
+          "For pain is just the C-thread's race.",
+          "No spooky realm, no split domain:",
+          "The mind is matter in the brain."
+        ],
+        greentext: [
+          "be pain",
+          "\"oh my god, the agonizing subjective texture of suffering\"",
+          "look under microscope",
+          "it's literal C-fibers firing electrical pulses",
+          "\"no wait, what about the qualitative difference between a burn and a pinch?\"",
+          "look under microscope again",
+          "literally just different rates of neuronal depolarization",
+          "did I stutter? mind is 1:1 brain state, pack your bags dualists"
+        ],
+        options: [
+          "Type Identity Theory",
+          "Computational Functionalism",
+          "Substance Dualism",
+          "Epiphenomenalism"
+        ],
+        correctOption: "Type Identity Theory",
+        proponents: "U.T. Place, J.J.C. Smart",
+        explanation: "Type Identity Theory argues that mental states are strictly identical to physical states of the brain. There are no spooky secondary properties: pain literally is the depolarisation or firing of specific neural assemblies."
+      },
+      {
+        day: 2,
+        position: "Behaviorism",
+        family: "Materialism (Philosophical)",
+        poem: [
+          "Speak not of inner, private light,",
+          "Observe the motion in plain sight.",
+          "A habit, reflex, posture, grin—",
+          "There is no phantom locked within."
+        ],
+        greentext: [
+          "> feel \"existential dread\"",
+          "> sit in a corner sighing and drinking black coffee",
+          "> professor says: \"interesting sighing-and-drinking response disposition\"",
+          "> \"no, you don't understand, I am weeping internally\"",
+          "> professor: \"internal weeping is just unvoiced throat-muscle tension\"",
+          "> pinch me",
+          "> I jump and yell",
+          "> \"excellent jump-avoidance reflex, 10/10 mind\"",
+          "> private mental theater is a myth, show me the motor outputs"
+        ],
+        options: [
+          "Illusionism",
+          "Behaviorism",
+          "Higher-Order Thought Theory",
+          "Biological Naturalism"
+        ],
+        correctOption: "Behaviorism",
+        proponents: "Gilbert Ryle, B.F. Skinner",
+        explanation: "Behaviorism holds that mental concepts can be fully defined by behavioral descriptions or dispositions. Private inner experience is rejected as a 'ghost in the machine' - to be in a mental state is simply to behave in a certain way."
+      },
+      {
+        day: 3,
+        position: "Computational Functionalism",
+        family: "Materialism (Computational)",
+        poem: [
+          "The flesh is cheap, the silicon fine,",
+          "What matters is the coded line.",
+          "If causal patterns play the part,",
+          "A clockwork gear can host a heart."
+        ],
+        greentext: [
+          "carbon chauvinists crying about their wet, squishy neurons",
+          "\"you need protein and myelin to truly feel!\"",
+          "okay, let's map the exact causal logic gates of your brain",
+          "port the brain's legacy codebase to a silicon chip",
+          "load it onto a system of water pipes and valves",
+          "load it onto a massive array of clockwork gears",
+          "the gears start asking if they have a soul",
+          "because they satisfy the exact same functional role",
+          "hardware is just scaffolding, software runs the universe"
+        ],
+        options: [
+          "Type Identity Theory",
+          "Biological Naturalism",
+          "Computational Functionalism",
+          "Enactive Cognition"
+        ],
+        correctOption: "Computational Functionalism",
+        proponents: "Hilary Putnam, Jerry Fodor",
+        explanation: "Computational Functionalism posits that mental states are functional states defined by their causal roles, independent of physical instantiation. This multiple-realizability means anything that implements the correct state machine possesses a mind."
+      },
+      {
+        day: 4,
+        position: "Illusionism / Eliminativism",
+        family: "Materialism (Eliminativist)",
+        poem: [
+          "You swear you feel a ruby glow,",
+          "A private, rich, internal show.",
+          "A user-phantom paints the scene—",
+          "No qualia haunt this cold machine."
+        ],
+        greentext: [
+          "\"guys I have a deep, rich inner life\"",
+          "sure you do, buddy, and I have a real girlfriend in Canada who goes to another school",
+          "you are literally just a cognitive routine querying its own buffer",
+          "brain has zero \"phenomenal paint\", just an unearned conviction that it does",
+          "you fell for your own brain's desktop wallpaper",
+          "\"b-but my raw feels! my intrinsic redness!\"",
+          "it's a glorified status report in a trench coat",
+          "introspective quallies in absolute shambles"
+        ],
+        options: [
+          "Property Dualism",
+          "Illusionism / Eliminativism",
+          "Epiphenomenalism",
+          "Attention Schema Theory"
+        ],
+        correctOption: "Illusionism / Eliminativism",
+        proponents: "Daniel Dennett, Keith Frankish",
+        explanation: "Illusionism (or eliminative materialism) argues that phenomenal consciousness and qualia do not exist. We are running an introspective 'user-illusion' that tricks us into believing there is a rich subjective canvas in the brain."
+      },
+      {
+        day: 5,
+        position: "Biological Naturalism",
+        family: "Materialism (Neurobiological)",
+        poem: [
+          "No software script can spark the flame,",
+          "Nor dual spirits play the game.",
+          "As bile from liver softly flows,",
+          "From living cells the feeling grows."
+        ],
+        greentext: [
+          "build a flawless digital simulation of a rainstorm",
+          "wait for computer to get wet... it doesn't",
+          "simulate a stomach digesting a digital steak... no nutrients found",
+          "simulate a brain on a silicon supercomputer",
+          "\"omg guys, it's conscious! it's thinking!\"",
+          "absolute clowns",
+          "biology and physical chemistry are not optional add-ons"
+        ],
+        options: [
+          "Computational Functionalism",
+          "Biological Naturalism",
+          "Strong Emergentism",
+          "Panpsychism"
+        ],
+        correctOption: "Biological Naturalism",
+        proponents: "John Searle",
+        explanation: "Biological Naturalism rejects dualism and computationalism alike. It asserts that consciousness is a real, high-level biological property caused entirely by physical, neurobiological brain processes, and cannot be duplicated by mere computational syntax."
+      },
+      {
+        day: 6,
+        position: "Epiphenomenalism",
+        family: "Materialism / Dualism",
+        poem: [
+          "The engine chugs along the track,",
+          "The whistle blows, the smoke drifts back.",
+          "It rides above the heavy wheels,",
+          "Yet steers no steel, despite what it feels."
+        ],
+        greentext: [
+          "brain chemistry decides to go grab a slice of pizza",
+          "sends signals down to arm",
+          "conscious mind: \"Ah, yes, I am hungry, I choose to grab pizza!\"",
+          "congratulations, you are a passenger in a self-driving car",
+          "holding a plastic toy steering wheel and screaming \"I AM TURNING RIGHT NOW!\"",
+          "your thoughts are just the steam drifting off the locomotive",
+          "physical chemistry does 100% of the work, you are just along for the ride"
+        ],
+        options: [
+          "Interactionist Dualism",
+          "Type Identity Theory",
+          "Epiphenomenalism",
+          "Dual-Aspect Monism"
+        ],
+        correctOption: "Epiphenomenalism",
+        proponents: "T.H. Huxley, Frank Jackson (early)",
+        explanation: "Epiphenomenalism suggests that physical brain states cause mental states, but those mental states have absolutely no causal influence in return. Subjective experience is like the steam rising off a train: visible, but not steering the engine."
+      },
+      {
+        day: 7,
+        position: "Strong Emergentism",
+        family: "Non-Reductive Physicalism",
+        poem: [
+          "The parts assemble, plain and bare,",
+          "Yet something brand new enters there.",
+          "A novel power wakes above,",
+          "To steer the wheels it rose out of."
+        ],
+        greentext: [
+          "stack basic, non-conscious physical particles together",
+          "just normal atoms following basic quantum mechanics",
+          "heap gets bigger and more complex",
+          "suddenly, a wild \"Consciousness\" appears",
+          "and it’s not just a fancy label",
+          "it starts exerting downward causal force on the very atoms making it up",
+          "rewriting physical laws from the top down",
+          "reductionists trying to explain this with straight faces: \"it's just magic complexity\""
+        ],
+        options: [
+          "Strong Emergentism",
+          "Type Identity Theory",
+          "Neutral Monism",
+          "Constitutive Panpsychism"
+        ],
+        correctOption: "Strong Emergentism",
+        proponents: "C.D. Broad, Roger Sperry",
+        explanation: "Strong Emergentism suggests that when a system reaches a certain threshold of physical complexity, it generates radically new mental properties that exhibit 'downward causation' - steering and influencing the lower-level particles that birthed it."
+      },
+      {
+        day: 8,
+        position: "Embodied & Enactive Cognition (4E)",
+        family: "Materialism (Embodied/Enactive)",
+        poem: [
+          "Confined not to a bony skull,",
+          "A static brain is blind and dull.",
+          "Through moving limbs and world entwined,",
+          "The act of living weaves the mind."
+        ],
+        greentext: [
+          "mad scientist puts a brain in a sterile glass jar",
+          "expects it to have a rich inner life",
+          "jar does absolutely nothing because it has no hands, eyes, or world",
+          "catch a baseball by running toward it",
+          "do I calculate parabolas in my head?",
+          "no, I just run so the ball's apparent optical speed looks linear",
+          "computation happens in my legs and eyes, not a central CPU",
+          "mind is not a program in a bone box, it's a dance with the environment"
+        ],
+        options: [
+          "Global Workspace Theory",
+          "Embodied & Enactive Cognition (4E)",
+          "Computational Functionalism",
+          "Attention Schema Theory"
+        ],
+        correctOption: "Embodied & Enactive Cognition (4E)",
+        proponents: "Francisco Varela, Alva Noë, Shaun Gallagher",
+        explanation: "Embodied & Enactive Cognition claims that consciousness doesn't occur solely inside the brain. Rather, it is enacted through dynamic, sensorimotor loops connecting our physical bodies, our actions, and our environment."
+      },
+      {
+        day: 9,
+        position: "Global Workspace Theory (GWT)",
+        family: "Materialism (Cognitive/Neuro)",
+        poem: [
+          "In quiet modules whispers start,",
+          "Each processor performs its part.",
+          "Until one voice ascends the stage,",
+          "And broadcasts loud across the page."
+        ],
+        greentext: [
+          "visual cortex processes a fast-moving black shape",
+          "motor cortex primes a jump; amygdala begins to sweat",
+          "all of this is happening in total unconscious darkness",
+          "suddenly, the shape hits the spotlight of the central stage",
+          "microphone drops: \"SPIDER DETECTED\" broadcast to every module",
+          "now the whole neural city is talking about it",
+          "consciousness is just the global bulletin board"
+        ],
+        options: [
+          "Integrated Information Theory",
+          "Higher-Order Thought Theory",
+          "Global Workspace Theory (GWT)",
+          "Predictive Processing"
+        ],
+        correctOption: "Global Workspace Theory (GWT)",
+        proponents: "Bernard Baars, Stanislas Dehaene",
+        explanation: "Global Workspace Theory likens the conscious brain to a theater stage. Countless specialized brain modules perform processes unconsciously in the wings, but whatever climbs onto the stage is globally broadcast across the whole network."
+      },
+      {
+        day: 10,
+        position: "Higher-Order Thought Theory (HOT)",
+        family: "Materialism (Higher-Order)",
+        poem: [
+          "A lower sight may sense the red,",
+          "Yet sleep unmindful in the head,",
+          "Until a higher thought awakes:",
+          "'I see this rose!'—and conscious makes."
+        ],
+        greentext: [
+          "> be retina: absorb photons, buzz happily",
+          "> visual cortex: construct pattern [RED_STUFF]",
+          "> still 100% biological zombie",
+          "> thalamus be screaming: \"bro look at the red thing!\"",
+          "> enter prefrontal cortex: \"ah, I am now thinking about the fact that you are representing red stuff\"",
+          "> *ZAP* conscious awareness unlocked",
+          "> \"OMG I CAN FEEL THE VIBRANT ESSENCE OF THE CRIMSON APPLE!\"",
+          "> no hall pass from the prefrontal cortex, no entry to reality"
+        ],
+        options: [
+          "Global Workspace Theory",
+          "Attention Schema Theory",
+          "Higher-Order Thought Theory (HOT)",
+          "Biological Naturalism"
+        ],
+        correctOption: "Higher-Order Thought Theory (HOT)",
+        proponents: "David Rosenthal, Hakwan Lau",
+        explanation: "Higher-Order Thought Theory posits that a basic mental state is entirely unconscious until we generate a secondary, higher-order thought or representation targeting it (e.g., 'I am aware of my visual experience of red')."
+      },
+      {
+        day: 11,
+        position: "Predictive Processing / Active Inference",
+        family: "Materialism (Computational/Neuro)",
+        poem: [
+          "The senses test what guesses make,",
+          "A grand, controlled, internal fake.",
+          "To quell surprise and errors tame,",
+          "The waking dream predicts the frame."
+        ],
+        greentext: [
+          "> be a squishy meat-computer locked in a pitch-black bony vault",
+          "> receive nothing but chaotic, meaningless electrical static from the dark",
+          "> wait for the physical world to show itself? lol, you'd be dead in milliseconds",
+          "> paint a top-down, fully rendered 3D tiger in the void just to be safe",
+          "> check incoming static only to measure how wrong your fantasy was",
+          "> edit your private dream until the bottom-up error signals fall silent",
+          "> \"real world\" is just a hallucination that agreed with the feedback"
+        ],
+        options: [
+          "Predictive Processing / Active Inference",
+          "Illusionism",
+          "Electromagnetic Field Theory",
+          "Behaviorism"
+        ],
+        correctOption: "Predictive Processing / Active Inference",
+        proponents: "Andy Clark, Anil Seth, Karl Friston",
+        explanation: "Predictive Processing asserts that the brain does not passively build representations of the world. Instead, it operates as a prediction engine, constantly projecting top-down hypotheses and only updating them using sensory 'prediction errors'."
+      },
+      {
+        day: 12,
+        position: "Attention Schema Theory (AST)",
+        family: "Materialism (Neurobiological)",
+        poem: [
+          "The spotlight darts across the scene,",
+          "The system draws a rough routine.",
+          "A sketch of how its focus bends,",
+          "Mistaken for a ghost it sends."
+        ],
+        greentext: [
+          "build a deep learning agent that tracks its own attention weights",
+          "simplified model leaves out physical details to keep processing fast",
+          "ask agent: \"Describe your internal attention process\"",
+          "agent looks at its simplified model",
+          "agent: \"I possess an invisible, non-physical aura of pure, focused awareness\"",
+          "\"it has no mass or location, yet it grasps things\"",
+          "you aren't conscious, you just have a sloppy internal caricature of attention"
+        ],
+        options: [
+          "Higher-Order Thought Theory",
+          "Attention Schema Theory (AST)",
+          "Global Workspace Theory",
+          "Computational Functionalism"
+        ],
+        correctOption: "Attention Schema Theory (AST)",
+        proponents: "Michael Paragraph, Michael Graziano",
+        explanation: "Attention Schema Theory suggests that consciousness is a descriptive, schematic model built by the brain to monitor and understand its own processes of deep attention. Because the model lacks physical details, the brain describes its attention as a 'spiritual soul' or 'pure awareness'."
+      },
+      {
+        day: 13,
+        position: "Integrated Information Theory (IIT)",
+        family: "Information / Foundational",
+        poem: [
+          "Where parts weave tight beyond their sum,",
+          "An intrinsic cause-and-effect will hum.",
+          "A single score of irreducible twine:",
+          "Maximize Phi, the spark will shine."
+        ],
+        greentext: [
+          "feed forward neural network with 100 billion parameters",
+          "zero feedback loops, information just flows straight through",
+          "Phi score = 0",
+          "completely dark, a giant silicon zombie",
+          "wire up a tiny 8-node photodiode grid with dense, recursive feedback",
+          "the system is intensely entangled with its own immediate past and future",
+          "Phi score > 0",
+          "congrats, the grid has a tiny, warm slice of subjective existence",
+          "consciousness is just intrinsic, integrated cause-effect power"
+        ],
+        options: [
+          "Global Workspace Theory",
+          "Integrated Information Theory (IIT)",
+          "Orch OR",
+          "Computational Functionalism"
+        ],
+        correctOption: "Integrated Information Theory (IIT)",
+        proponents: "Giulio Tononi, Christof Koch",
+        explanation: "Integrated Information Theory claims that consciousness is identical to integrated information (measured by Phi). A system feels conscious if it possesses high intrinsic cause-effect power as an irreducible whole, leading to some panpsychist conclusions."
+      },
+      {
+        day: 14,
+        position: "Electromagnetic Field Theory",
+        family: "Materialism (EM Field)",
+        poem: [
+          "Forget the point-to-point delay,",
+          "Where discrete cables make their way.",
+          "A shifting cloud of charge and wave",
+          "Unites the thoughts inside the cave."
+        ],
+        greentext: [
+          "standard neuroscientists tracking discrete synaptic spikes like telegraph wires",
+          "completely ignore the massive, brain-wide electromagnetic storm they kick up",
+          "field physically loops back down to dictate which neurons fire next",
+          "ephaptic coupling goes brrr",
+          "you're trying to explain a stadium wave by dissecting one fan's kneecap",
+          "thoughts aren't copper cables",
+          "the soul isn't a wire, it's the continuous radio broadcast of the brain"
+        ],
+        options: [
+          "Electromagnetic Field Theory",
+          "Orch OR",
+          "Type Identity Theory",
+          "Enactive Cognition"
+        ],
+        correctOption: "Electromagnetic Field Theory",
+        proponents: "Johnjoe McFadden, Susan Pockett",
+        explanation: "Electromagnetic Field Theory posits that consciousness does not lie in point-to-point synaptic firing, but in the continuous, unified electromagnetic field generated by neural activity, which in turn recursively influences neural behavior (ephaptic coupling)."
+      },
+      {
+        day: 15,
+        position: "Orchestrated Objective Reduction (Orch OR)",
+        family: "Quantum & Dimensional",
+        poem: [
+          "In hollow tubes the states suspend,",
+          "Till gravity commands their end.",
+          "A quiet snap in warm, wet space,",
+          "Leaves quantum scars on spacetime's face."
+        ],
+        greentext: [
+          "\"biological systems are too warm and wet for quantum coherence!\"",
+          "\"decoherence will obliterate the states in a femtisecond!\"",
+          "neuronal microtubule lattice: \"hold my beer\"",
+          "insulate quantum superpositions inside structural tubulin polymers",
+          "let them evolve until reaching gravitational self-collapse threshold",
+          "*snap*",
+          "spacetime geometry punctured at the Planck scale, non-computable insight born",
+          "checkmate, classical Turing-machine physicalists"
+        ],
+        options: [
+          "Electromagnetic Field Theory",
+          "Integrated Information Theory",
+          "Orchestrated Objective Reduction (Orch OR)",
+          "Strong Emergentism"
+        ],
+        correctOption: "Orchestrated Objective Reduction (Orch OR)",
+        proponents: "Roger Penrose, Stuart Hameroff",
+        explanation: "Orch OR proposes that quantum computations occur within structural microtubules inside neurons, which build up superpositions until they trigger a self-collapse (Objective Reduction) of the spacetime geometry itself, creating a unified state of awareness."
+      },
+      {
+        day: 16,
+        position: "Panprotopsychism",
+        family: "Panpsychisms / Monisms",
+        poem: [
+          "No conscious spark in dust alone,",
+          "Yet more than dead, inert gray stone.",
+          "Dormant seeds of precursor light,",
+          "Unite to make the waking bright."
+        ],
+        greentext: [
+          "try to build consciousness out of purely inert, dead physical matter",
+          "fail because of the hard problem / brute emergence (impossible emergence)",
+          "try to say fundamental particles are fully conscious",
+          "\"quarks are having little thoughts\" - get laughed out of the department",
+          "plus the combination problem is a nightmare",
+          "middle ground: particles aren't conscious, but they aren't neutral either",
+          "they have \"proto-phenomenal\" properties",
+          "mental equivalent of electrical charges waiting to complete a circuit",
+          "assemble them correctly, and the dormant spark finally catches fire"
+        ],
+        options: [
+          "Constitutive Panpsychism",
+          "Panprotopsychism",
+          "Neutral Monism",
+          "Substance Dualism"
+        ],
+        correctOption: "Panprotopsychism",
+        proponents: "David Chalmers",
+        explanation: "Panprotopsychism holds that the fundamental entities of reality possess dormant, 'proto-phenomenal' qualities. They are not fully conscious themselves, but when structured appropriately, they combine seamlessly to instantiate conscious minds."
+      },
+      {
+        day: 17,
+        position: "Constitutive Panpsychism",
+        family: "Panpsychisms",
+        poem: [
+          "From quarks that spin to stars that gleam,",
+          "The smallest speck enjoys a dream.",
+          "Stack micro-sparks in complex art,",
+          "And human minds from pebbles start."
+        ],
+        greentext: [
+          "physics lists mass, spin, and charge of an electron",
+          "\"but what is the electron actually *like* in itself, underneath the math?\"",
+          "physics: \"shrug, we only measure behavior and relations\"",
+          "let's say its intrinsic nature is a microscopic speck of subjective experience",
+          "stack 10^27 of these tiny, feeling lego bricks together",
+          "and boom, you get a human mind",
+          "yes, your tea cup is technically having a very dull, atomic-level daydream"
+        ],
+        options: [
+          "Cosmopsychism",
+          "Constitutive Panpsychism",
+          "Property Dualism",
+          "Panprotopsychism"
+        ],
+        correctOption: "Constitutive Panpsychism",
+        proponents: "Philip Goff, Galen Strawson",
+        explanation: "Constitutive Panpsychism asserts that all fundamental physical objects possess basic, micro-level conscious experience. These micro-minds stack and combine directly to compose macroscopic minds, resolving the mystery of emergence."
+      },
+      {
+        day: 18,
+        position: "Substance Dualism",
+        family: "Dualisms",
+        poem: [
+          "Extended flesh belongs to earth,",
+          "While thinking soul has timeless birth.",
+          "Two worlds apart, yet bridge the chasm,",
+          "Where spirit moves the mortal plasm."
+        ],
+        greentext: [
+          "wake up",
+          "my body is 3D and occupies space",
+          "my thoughts have no width, length, or physical location",
+          "clearly, they cannot be the same stuff",
+          "conclusion: there is a physical world of matter",
+          "and an entirely separate, non-physical world of pure spirit",
+          "\"but how do they talk to each other?\"",
+          "pineal gland sweatily trying to act as a metaphysical Wi-Fi router",
+          "keeping the ghost and the machine in perfect, precarious sync"
+        ],
+        options: [
+          "Substance Dualism",
+          "Property Dualism",
+          "Epiphenomenalism",
+          "Idealism"
+        ],
+        correctOption: "Substance Dualism",
+        proponents: "René Descartes",
+        explanation: "Substance Dualism claims that reality consists of two fundamentally distinct substances: physical matter (which has extension) and mind (which has no extension but is active). The main challenge lies in explaining how they interact."
+      },
+      {
+        day: 19,
+        position: "Property Dualism",
+        family: "Dualisms",
+        poem: [
+          "One single clay the sculptor takes,",
+          "Yet double facets nature makes:",
+          "The atoms follow physics' laws,",
+          "While private feels evade the cause."
+        ],
+        greentext: [
+          "substance dualism is too messy (where does the soul go?)",
+          "materialism is too blind (ignores the actual experience of pain)",
+          "let's compromise: there is only one physical substance in the universe",
+          "basic brain matter",
+          "but this single substance has a double nature",
+          "it can express physical properties (mass, electrical potential)",
+          "and it can express totally irreducible, non-physical properties (the taste of chocolate)",
+          "the brain is one coin, but the mental and physical sides are cast in different metals"
+        ],
+        options: [
+          "Substance Dualism",
+          "Property Dualism",
+          "Type Identity Theory",
+          "Epiphenomenalism"
+        ],
+        correctOption: "Property Dualism",
+        proponents: "David Chalmers, Thomas Nagel",
+        explanation: "Property Dualism claims there is only one substance in the universe (matter/physical things), but this substance can instantiate two fundamentally distinct, irreducible sets of properties: physical properties and non-physical phenomenal properties."
+      },
+      {
+        day: 20,
+        position: "Dual-Aspect Monism",
+        family: "Monisms / Neutral Monism",
+        poem: [
+          "One coin alone within the hand,",
+          "Two faces known across the land.",
+          "Look from within: the soul is clear;",
+          "Look from without: the brains appear."
+        ],
+        greentext: [
+          "\"is reality fundamentally mental or physical?\"",
+          "yes; it's just one underlying thing viewed from two different angles",
+          "look at the phenomenon from the inside: it feels like a conscious thought",
+          "look at the exact same phenomenon from the outside: it looks like a firing synapse",
+          "the mental and physical don't interact or cause one another",
+          "they are just the heads and tails of a single, deeper cosmic coin",
+          "Spinoza and quantum physicists high-fiving in the corner"
+        ],
+        options: [
+          "Neutral Monism",
+          "Dual-Aspect Monism",
+          "Property Dualism",
+          "Type Identity Theory"
+        ],
+        correctOption: "Dual-Aspect Monism",
+        proponents: "Baruch Spinoza, Wolfgang Pauli, Carl Jung",
+        explanation: "Dual-Aspect Monism posits that the mental and the physical are co-equal, complementary, co-arising aspects of an underlying single reality that is neither strictly mental nor strictly physical, similar to a coin viewed from two angles."
+      },
+      {
+        day: 21,
+        position: "Neutral Monism",
+        family: "Neutral Monism",
+        poem: [
+          "Neither mind nor clay at heart,",
+          "A nameless thread makes every part.",
+          "Arranged one way, a stone is wrought;",
+          "Arranged another, wakes a thought."
+        ],
+        greentext: [
+          "mind is too ghostly, matter is too rigid",
+          "delete both from database",
+          "replace with a single, nameless, completely neutral substance",
+          "weave mind and matter out of it like a cosmic 3D printer",
+          "if you organize this neutral stuff in one simple configuration, you get a rock",
+          "if you organize it in a highly complex feedback loop, you get a conscious thought",
+          "the clay of the universe has no flavor of its own, but can be baked into any dish"
+        ],
+        options: [
+          "Dual-Aspect Monism",
+          "Neutral Monism",
+          "Substance Dualism",
+          "Panprotopsychism"
+        ],
+        correctOption: "Neutral Monism",
+        proponents: "Bertrand Russell, Ernst Mach",
+        explanation: "Neutral Monism proposes that the fundamental fabric of reality is intrinsically neither mental nor physical, but manifests as both depending on relational configuration. Mind and matter are secondary patterns built from a neutral foundation."
+      },
+      {
+        day: 22,
+        position: "Cosmopsychism",
+        family: "Panpsychisms / Monisms",
+        poem: [
+          "Divide not mind to microscopic sand;",
+          "One single Ocean spans the land.",
+          "Our little selves are whirlpools spun,",
+          "Brief ripples in the Cosmic One."
+        ],
+        greentext: [
+          "panpsychists trying to glue 10^27 tiny, conscious quarks together",
+          "\"how do they combine though?\"",
+          "get stuck on the combination problem for a century",
+          "let's run the film in reverse: start with one conscious Universe",
+          "we are not built from parts; we are localized whirlpools in the cosmic ocean",
+          "the universe didn't build your mind, it just pinched off a tiny piece for a bit"
+        ],
+        options: [
+          "Constitutive Panpsychism",
+          "Cosmopsychism",
+          "Idealism",
+          "Biological Naturalism"
+        ],
+        correctOption: "Cosmopsychism",
+        proponents: "Yujin Nagasawa, Freya Mathews",
+        explanation: "Cosmopsychism suggests that the cosmos as a whole is the primary, fundamental conscious entity. Individual human minds are not compiled from smaller blocks, but are derived as localized whirlpools within this singular universal field."
+      },
+      {
+        day: 23,
+        position: "Idealism (Analytic / Objective)",
+        family: "Idealisms",
+        poem: [
+          "The physical world is but a guise,",
+          "A dream beheld by boundless eyes.",
+          "The rocks and stars are ripples seen,",
+          "On consciousness’s sole screen."
+        ],
+        greentext: [
+          "\"matter is a solid, objective substance floating in empty space-time\"",
+          "imagine still believing in 17th-century physics lol",
+          "space and time are just the formatting rules of your sensory dashboard",
+          "there is no physical world \"out there\", only a singular mental field",
+          "we are dissociated alters of the cosmic mind having a highly coordinated dream"
+        ],
+        options: [
+          "Cosmopsychism",
+          "Idealism (Analytic / Objective)",
+          "Neutral Monism",
+          "Illusionism"
+        ],
+        correctOption: "Idealism (Analytic / Objective)",
+        proponents: "George Berkeley, Bernardo Kastrup",
+        explanation: "Analytic Idealism states that the physical world is a representation or localized appearance within a broader universal mental field. Space, time, and matter are not basic; they are secondary constructs formatted by conscious perception."
+      },
+      {
+        day: 24,
+        position: "New Mysterianism / Cognitive Closure",
+        family: "Challenge Theories",
+        poem: [
+          "Like monkeys baffled by calculus charts,",
+          "Our wiring stops before it starts.",
+          "The riddle is real, the knot is tied,",
+          "Forever locked to eyes inside."
+        ],
+        greentext: [
+          "> spend 3,000 years wrestling with the Mind-Body Problem",
+          "> dog stares at chalkboard covered in quantum electrodynamics",
+          "> dog is not stupid, dog is simply cognitively closed to vector calculus",
+          "> why do naked apes assume their savannah-evolved wetware can solve fundamental ontology?",
+          "> mind-brain link is probably a completely natural, mechanical law",
+          "> our species just lacks the conceptual wetware to ever represent it",
+          "> like trying to run World of Warcraft on a stone abacus",
+          "> put the philosophy degree down, touch some grass, accept the biological blind spot"
+        ],
+        options: [
+          "Illusionism",
+          "New Mysterianism / Cognitive Closure",
+          "Epiphenomenalism",
+          "Dual-Aspect Monism"
+        ],
+        correctOption: "New Mysterianism / Cognitive Closure",
+        proponents: "Colin McGinn, Steven Pinker",
+        explanation: "New Mysterianism (or Cognitive Closure) claims that the mind-body link is a natural phenomenon, but our cognitive architecture lacks the computational properties to ever understand or solve it, much like an ape is cognitively closed to calculus."
+      }
+    ];
+  </script>
+
+  <!-- ========================================== -->
+  <!-- APPLICATION LOGIC                          -->
+  <!-- ========================================== -->
+  <script id="app-logic">
+    // Local Storage state management keys
+    const STATE_KEY = 'loc_advent_calendar_state_v1';
+
+    let appState = {
+      demoMode: false,
+      selectedDay: null,
+      unlockedDays: [1], // always start with Day 1 unlocked
+      completedAnswers: {} // dayNumber -> { chosenOption, isCorrect, timestamp }
+    };
+
+    // Load state
+    function loadState() {
+      try {
+        const stored = localStorage.getItem(STATE_KEY);
+        if (stored) {
+          appState = JSON.parse(stored);
+        }
+      } catch (e) {
+        console.warn('LocalStorage access issue, running in-memory', e);
+      }
+    }
+
+    // Save state
+    function saveState() {
+      try {
+        localStorage.setItem(STATE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        console.warn('LocalStorage save failed', e);
+      }
+      updateStatsUI();
+    }
+
+    // Determine lock state based on today's actual day in December
+    function isDayUnlocked(dayNumber) {
+      if (appState.demoMode) return true;
+      
+      const now = new Date();
+      const currentMonth = now.getMonth(); // 0-indexed (11 is December)
+      const currentDate = now.getDate();
+
+      // If it is currently December 1 to 24, restrict access based on the day of the month
+      if (currentMonth === 11 && currentDate >= 1 && currentDate <= 24) {
+        return currentDate >= dayNumber;
+      }
+      
+      // Outside of December 1-24, the calendar is fully accessible
+      return true;
+    }
+
+    // UI updating functions
+    function updateStatsUI() {
+      // Unlocked count
+      let count = 0;
+      for (let i = 1; i <= 24; i++) {
+        if (isDayUnlocked(i)) count++;
+      }
+      document.getElementById('stats-unlocked').textContent = `${count}/24`;
+      
+      // Calculate accuracy
+      const answersArray = Object.values(appState.completedAnswers);
+      const totalAnswered = answersArray.length;
+      const correctAnswers = answersArray.filter(ans => ans.isCorrect).length;
+      const accuracyPct = totalAnswered > 0 ? Math.round((correctAnswers / totalAnswered) * 100) : 0;
+      
+      document.getElementById('stats-accuracy').textContent = `${correctAnswers}/${totalAnswered} (${accuracyPct}%)`;
+    }
+
+    // Render advent grid
+    function renderAdventGrid() {
+      const grid = document.getElementById('advent-grid');
+      grid.innerHTML = '';
+
+      for (let i = 1; i <= 24; i++) {
+        const door = document.createElement('div');
+        door.className = 'day-door';
+        door.dataset.day = i;
+        
+        const unlocked = isDayUnlocked(i);
+        const ans = appState.completedAnswers[i];
+        
+        if (!unlocked) {
+          door.classList.add('locked');
+        } else {
+          // If this is currently selected challenge
+          if (appState.selectedDay === i) {
+            door.classList.add('active-door');
+          }
+          
+          if (ans) {
+            if (ans.isCorrect) {
+              door.classList.add('correct');
+            } else {
+              door.classList.add('incorrect');
+            }
+          }
+        }
+
+        // Inside layout
+        const numSpan = document.createElement('span');
+        numSpan.className = 'day-number';
+        numSpan.textContent = i;
+        door.appendChild(numSpan);
+
+        const iconSpan = document.createElement('span');
+        iconSpan.className = 'day-status-icon';
+        if (!unlocked) {
+          iconSpan.textContent = '🔒';
+        } else if (ans) {
+          iconSpan.textContent = ans.isCorrect ? '✅' : '❌';
+        } else {
+          iconSpan.textContent = '🌟';
+        }
+        door.appendChild(iconSpan);
+
+        // Click interaction
+        door.addEventListener('click', () => {
+          if (!unlocked) {
+            alert(`Day ${i} is locked! Use the 'Demo Mode' toggle in the header to bypass calendar locks.`);
+            return;
+          }
+          selectDay(i);
+        });
+
+        grid.appendChild(door);
+      }
+    }
+
+    // Select active advent day
+    function selectDay(dayNumber) {
+      appState.selectedDay = dayNumber;
+      saveState();
+
+      // Highlight in grid
+      const doors = document.querySelectorAll('.day-door');
+      doors.forEach(d => {
+        d.classList.remove('active-door');
+        if (parseInt(d.dataset.day) === dayNumber) {
+          d.classList.add('active-door');
+        }
+      });
+
+      // Show/Hide panels
+      document.getElementById('empty-state-wrapper').classList.add('hidden');
+      document.getElementById('clue-section-wrapper').classList.remove('hidden');
+
+      const puzzle = PUZZLES.find(p => p.day === dayNumber);
+      if (!puzzle) return;
+
+      // Populate clues
+      document.getElementById('active-day-heading').textContent = `Day ${dayNumber} Challenge`;
+      
+      const completed = appState.completedAnswers[dayNumber];
+      const familyBadgeOuter = document.getElementById('active-day-family-outer');
+      const familyBadge = document.getElementById('active-day-family');
+      
+      if (completed) {
+        familyBadge.textContent = puzzle.family;
+        familyBadge.style.filter = 'none';
+        familyBadgeOuter.style.opacity = '1';
+      } else {
+        familyBadge.textContent = '🔒 Hidden';
+        familyBadgeOuter.style.opacity = '0.7';
+      }
+
+      // Reset Tab views
+      showTab('poem');
+
+      // Populate Poem
+      const poemBox = document.getElementById('poem-clue-box');
+      poemBox.innerHTML = puzzle.poem.map(line => `<div>${line}</div>`).join('');
+
+      // Populate Greentext
+      const greentextBox = document.getElementById('greentext-clue-box');
+      greentextBox.innerHTML = puzzle.greentext.map(line => `<div class="greentext-line">${line}</div>`).join('');
+
+      // Render Multiple Choice Options
+      const optionsBox = document.getElementById('options-box');
+      optionsBox.innerHTML = '';
+
+      puzzle.options.forEach(opt => {
+        const btn = document.createElement('button');
+        btn.className = 'option-btn';
+        btn.textContent = opt;
+
+        if (completed) {
+          btn.disabled = true;
+          if (opt === puzzle.correctOption) {
+            btn.classList.add('selected-correct');
+            btn.innerHTML += ' <span>✅</span>';
+          } else if (opt === completed.chosenOption) {
+            btn.classList.add('selected-incorrect');
+            btn.innerHTML += ' <span>❌</span>';
+          }
+        } else {
+          btn.addEventListener('click', () => submitAnswer(dayNumber, opt));
+        }
+
+        optionsBox.appendChild(btn);
+      });
+
+      // Show/hide Explanation Box
+      const explanationBox = document.getElementById('explanation-box');
+      if (completed) {
+        explanationBox.style.display = 'block';
+        const statusHeader = document.getElementById('explanation-status');
+        if (completed.isCorrect) {
+          statusHeader.textContent = '🎉 Correct Answer!';
+          statusHeader.style.color = 'var(--accent-green)';
+        } else {
+          statusHeader.textContent = `❌ Incorrect (Correct: ${puzzle.correctOption})`;
+          statusHeader.style.color = 'var(--accent-red)';
+        }
+        document.getElementById('explanation-text').textContent = puzzle.explanation;
+        document.getElementById('explanation-key-proponents').textContent = `Key Thinkers: ${puzzle.proponents}`;
+      } else {
+        explanationBox.style.display = 'none';
+      }
+    }
+
+    // Submit user multiple choice wager
+    function submitAnswer(dayNumber, chosenOption) {
+      if (appState.completedAnswers[dayNumber]) return;
+
+      const puzzle = PUZZLES.find(p => p.day === dayNumber);
+      if (!puzzle) return;
+
+      const isCorrect = chosenOption === puzzle.correctOption;
+      
+      appState.completedAnswers[dayNumber] = {
+        chosenOption: chosenOption,
+        isCorrect: isCorrect,
+        timestamp: Date.now()
+      };
+
+      // Automatically unlock next day in linear outside-December modes (regardless of correctness)
+      if (dayNumber < 24) {
+        if (!appState.unlockedDays.includes(dayNumber + 1)) {
+          appState.unlockedDays.push(dayNumber + 1);
+        }
+      }
+
+      saveState();
+      renderAdventGrid();
+      selectDay(dayNumber);
+    }
+
+    // Handle clues tabs switching
+    function showTab(tabName) {
+      const poemBtn = document.getElementById('tab-btn-poem');
+      const greenBtn = document.getElementById('tab-btn-greentext');
+      const poemBox = document.getElementById('poem-clue-box');
+      const greenBox = document.getElementById('greentext-clue-box');
+
+      if (tabName === 'poem') {
+        poemBtn.classList.add('active');
+        greenBtn.classList.remove('active');
+        poemBox.classList.remove('hidden');
+        greenBox.classList.add('hidden');
+      } else {
+        poemBtn.classList.remove('active');
+        greenBtn.classList.add('active');
+        poemBox.classList.add('hidden');
+        greenBox.classList.remove('hidden');
+      }
+    }
+
+    // Global events initialization
+    document.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      updateStatsUI();
+      renderAdventGrid();
+
+      // Ensure Demo Mode is always visible for testing
+      const demoModeContainer = document.getElementById('demo-mode-container');
+      if (demoModeContainer) {
+        demoModeContainer.style.display = 'flex';
+      }
+
+      // Demo Mode Toggle handler
+      const demoToggle = document.getElementById('demo-mode-toggle');
+      demoToggle.checked = appState.demoMode;
+      demoToggle.addEventListener('change', (e) => {
+        appState.demoMode = e.target.checked;
+        saveState();
+        renderAdventGrid();
+        if (appState.selectedDay) {
+          selectDay(appState.selectedDay);
+        }
+      });
+
+      // Reset Modal elements
+      const resetModal = document.getElementById('reset-modal');
+      const cancelBtn = document.getElementById('confirm-cancel-btn');
+      const okBtn = document.getElementById('confirm-ok-btn');
+
+      // Reset Grid handler
+      document.getElementById('reset-progress-btn').addEventListener('click', () => {
+        resetModal.classList.remove('hidden');
+      });
+
+      cancelBtn.addEventListener('click', () => {
+        resetModal.classList.add('hidden');
+      });
+
+      okBtn.addEventListener('click', () => {
+        appState = {
+          demoMode: demoToggle.checked,
+          selectedDay: null,
+          unlockedDays: [1],
+          completedAnswers: {}
+        };
+        saveState();
+        renderAdventGrid();
+        
+        // Reset Focus card view
+        document.getElementById('empty-state-wrapper').classList.remove('hidden');
+        document.getElementById('clue-section-wrapper').classList.add('hidden');
+        resetModal.classList.add('hidden');
+      });
+
+      // Tab button bindings
+      document.getElementById('tab-btn-poem').addEventListener('click', () => showTab('poem'));
+      document.getElementById('tab-btn-greentext').addEventListener('click', () => showTab('greentext'));
+    });
+  </script>
+</body>
+</html>
