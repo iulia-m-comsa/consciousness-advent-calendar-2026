@@ -1,4 +1,4 @@
-# Iulia's Consciousness Advent Calendar 2026
+# 🌌 Iulia's Consciousness Advent Calendar 2026
 Learn about different philosophical perspectives on consciousness in a fun way this Christmas!
 
 ## 📄 License
