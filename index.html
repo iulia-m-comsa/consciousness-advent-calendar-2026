@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Iulia's Consciousness Advent Calendar 2026</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22about:invalid#zPythonSafez viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌌</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌌</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
@@ -588,6 +588,25 @@
       align-items: center;
     }
 
+    .citations {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+
+    .citations a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .citations a:hover {
+      color: #22d3ee;
+      text-decoration: underline;
+    }
+
     /* Hidden element helper */
     .hidden {
       display: none !important;
@@ -660,8 +679,8 @@
       </div>
 
       <div class="controls-top">
-        <div class="switch-container" id="demo-mode-container">
-          <span class="switch-label">Demo Mode (internal only)</span>
+        <div class="switch-container" id="demo-mode-container" style="display: none;">
+          <span class="switch-label">Demo Mode</span>
           <label class="switch">
             <input type="checkbox" id="demo-mode-toggle">
             <span class="slider"></span>
@@ -673,6 +692,7 @@
 
   <main>
     <div class="intro-banner">
+      <h2>❄️ Solve the Great Mysteries of Consciousness</h2>
       <p>This interactive countdown game challenges you to explore the ultimate spectrum of mind-body solutions, distilled into 24 foundational paradigms. Click on any unlocked day to reveal the dual-clue riddles, test your conceptual knowledge, and wager your philosophical hypothesis!</p>
     </div>
 
@@ -749,7 +769,7 @@
           <div style="font-size: 3rem; margin-bottom: 1rem;">🌌</div>
           <h3>No Day Selected</h3>
           <p style="max-width: 320px; margin: 0.5rem auto 0 auto; font-size: 0.9rem;">
-            Select an unlocked day from the countdown grid to reveal its clues.
+            Select an unlocked calendar day on the left to reveal its deep philosophical riddles.
           </p>
         </div>
       </div>
@@ -791,14 +811,14 @@
           "The mind is matter in the brain."
         ],
         greentext: [
-          "be pain",
-          "\"oh my god, the agonizing subjective texture of suffering\"",
-          "look under microscope",
-          "it's literal C-fibers firing electrical pulses",
-          "\"no wait, what about the qualitative difference between a burn and a pinch?\"",
-          "look under microscope again",
-          "literally just different rates of neuronal depolarization",
-          "did I stutter? mind is 1:1 brain state, pack your bags dualists"
+          "> be pain",
+          "> \"oh my god, the agonizing subjective texture of suffering\"",
+          "> look under microscope",
+          "> it's literal C-fibers firing electrical pulses",
+          "> \"no wait, what about the qualitative difference between a burn and a pinch?\"",
+          "> look under microscope again",
+          "> literally just different rates of neuronal depolarization",
+          "> did I stutter? mind is 1:1 brain state, pack your bags dualists"
         ],
         options: [
           "Type Identity Theory",
@@ -852,15 +872,15 @@
           "A clockwork gear can host a heart."
         ],
         greentext: [
-          "carbon chauvinists crying about their wet, squishy neurons",
-          "\"you need protein and myelin to truly feel!\"",
-          "okay, let's map the exact causal logic gates of your brain",
-          "port the brain's legacy codebase to a silicon chip",
-          "load it onto a system of water pipes and valves",
-          "load it onto a massive array of clockwork gears",
-          "the gears start asking if they have a soul",
-          "because they satisfy the exact same functional role",
-          "hardware is just scaffolding, software runs the universe"
+          "> carbon chauvinists crying about their wet, squishy neurons",
+          "> \"you need protein and myelin to truly feel!\"",
+          "> okay, let's map the exact causal logic gates of your brain",
+          "> port the brain's legacy codebase to a silicon chip",
+          "> load it onto a system of water pipes and valves",
+          "> load it onto a massive array of clockwork gears",
+          "> the gears start asking if they have a soul",
+          "> because they satisfy the exact same functional role",
+          "> hardware is just scaffolding, software runs the universe"
         ],
         options: [
           "Type Identity Theory",
@@ -883,14 +903,14 @@
           "No qualia haunt this cold machine."
         ],
         greentext: [
-          "\"guys I have a deep, rich inner life\"",
-          "sure you do, buddy, and I have a real girlfriend in Canada who goes to another school",
-          "you are literally just a cognitive routine querying its own buffer",
-          "brain has zero \"phenomenal paint\", just an unearned conviction that it does",
-          "you fell for your own brain's desktop wallpaper",
-          "\"b-but my raw feels! my intrinsic redness!\"",
-          "it's a glorified status report in a trench coat",
-          "introspective quallies in absolute shambles"
+          "> \"guys I have a deep, rich inner life\"",
+          "> sure you do, buddy, and I have a real girlfriend in Canada who goes to another school",
+          "> you are literally just a cognitive routine querying its own buffer",
+          "> brain has zero \"phenomenal paint\", just an unearned conviction that it does",
+          "> you fell for your own brain's desktop wallpaper",
+          "> \"b-but my raw feels! my intrinsic redness!\"",
+          "> it's a glorified status report in a trench coat",
+          "> introspective quallies in absolute shambles"
         ],
         options: [
           "Property Dualism",
@@ -913,13 +933,13 @@
           "From living cells the feeling grows."
         ],
         greentext: [
-          "build a flawless digital simulation of a rainstorm",
-          "wait for computer to get wet... it doesn't",
-          "simulate a stomach digesting a digital steak... no nutrients found",
-          "simulate a brain on a silicon supercomputer",
-          "\"omg guys, it's conscious! it's thinking!\"",
-          "absolute clowns",
-          "biology and physical chemistry are not optional add-ons"
+          "> build a flawless digital simulation of a rainstorm",
+          "> wait for computer to get wet... it doesn't",
+          "> simulate a stomach digesting a digital steak... no nutrients found",
+          "> simulate a brain on a silicon supercomputer",
+          "> \"omg guys, it's conscious! it's thinking!\"",
+          "> absolute clowns",
+          "> biology and physical chemistry are not optional add-ons"
         ],
         options: [
           "Computational Functionalism",
@@ -942,13 +962,13 @@
           "Yet steers no steel, despite what it feels."
         ],
         greentext: [
-          "brain chemistry decides to go grab a slice of pizza",
-          "sends signals down to arm",
-          "conscious mind: \"Ah, yes, I am hungry, I choose to grab pizza!\"",
-          "congratulations, you are a passenger in a self-driving car",
-          "holding a plastic toy steering wheel and screaming \"I AM TURNING RIGHT NOW!\"",
-          "your thoughts are just the steam drifting off the locomotive",
-          "physical chemistry does 100% of the work, you are just along for the ride"
+          "> brain chemistry decides to go grab a slice of pizza",
+          "> sends signals down to arm",
+          "> conscious mind: \"Ah, yes, I am hungry, I choose to grab pizza!\"",
+          "> congratulations, you are a passenger in a self-driving car",
+          "> holding a plastic toy steering wheel and screaming \"I AM TURNING RIGHT NOW!\"",
+          "> your thoughts are just the steam drifting off the locomotive",
+          "> physical chemistry does 100% of the work, you are just along for the ride"
         ],
         options: [
           "Interactionist Dualism",
@@ -971,14 +991,14 @@
           "To steer the wheels it rose out of."
         ],
         greentext: [
-          "stack basic, non-conscious physical particles together",
-          "just normal atoms following basic quantum mechanics",
-          "heap gets bigger and more complex",
-          "suddenly, a wild \"Consciousness\" appears",
-          "and it’s not just a fancy label",
-          "it starts exerting downward causal force on the very atoms making it up",
-          "rewriting physical laws from the top down",
-          "reductionists trying to explain this with straight faces: \"it's just magic complexity\""
+          "> stack basic, non-conscious physical particles together",
+          "> just normal atoms following basic quantum mechanics",
+          "> heap gets bigger and more complex",
+          "> suddenly, a wild \"Consciousness\" appears",
+          "> and it’s not just a fancy label",
+          "> it starts exerting downward causal force on the very atoms making it up",
+          "> rewriting physical laws from the top down",
+          "> reductionists trying to explain this with straight faces: \"it's just magic complexity\""
         ],
         options: [
           "Strong Emergentism",
@@ -1001,14 +1021,14 @@
           "The act of living weaves the mind."
         ],
         greentext: [
-          "mad scientist puts a brain in a sterile glass jar",
-          "expects it to have a rich inner life",
-          "jar does absolutely nothing because it has no hands, eyes, or world",
-          "catch a baseball by running toward it",
-          "do I calculate parabolas in my head?",
-          "no, I just run so the ball's apparent optical speed looks linear",
-          "computation happens in my legs and eyes, not a central CPU",
-          "mind is not a program in a bone box, it's a dance with the environment"
+          "> mad scientist puts a brain in a sterile glass jar",
+          "> expects it to have a rich inner life",
+          "> jar does absolutely nothing because it has no hands, eyes, or world",
+          "> catch a baseball by running toward it",
+          "> do I calculate parabolas in my head?",
+          "> no, I just run so the ball's apparent optical speed looks linear",
+          "> computation happens in my legs and eyes, not a central CPU",
+          "> mind is not a program in a bone box, it's a dance with the environment"
         ],
         options: [
           "Global Workspace Theory",
@@ -1031,13 +1051,13 @@
           "And broadcasts loud across the page."
         ],
         greentext: [
-          "visual cortex processes a fast-moving black shape",
-          "motor cortex primes a jump; amygdala begins to sweat",
-          "all of this is happening in total unconscious darkness",
-          "suddenly, the shape hits the spotlight of the central stage",
-          "microphone drops: \"SPIDER DETECTED\" broadcast to every module",
-          "now the whole neural city is talking about it",
-          "consciousness is just the global bulletin board"
+          "> visual cortex processes a fast-moving black shape",
+          "> motor cortex primes a jump; amygdala begins to sweat",
+          "> all of this is happening in total unconscious darkness",
+          "> suddenly, the shape hits the spotlight of the central stage",
+          "> microphone drops: \"SPIDER DETECTED\" broadcast to every module",
+          "> now the whole neural city is talking about it",
+          "> consciousness is just the global bulletin board"
         ],
         options: [
           "Integrated Information Theory",
@@ -1119,13 +1139,13 @@
           "Mistaken for a ghost it sends."
         ],
         greentext: [
-          "build a deep learning agent that tracks its own attention weights",
-          "simplified model leaves out physical details to keep processing fast",
-          "ask agent: \"Describe your internal attention process\"",
-          "agent looks at its simplified model",
-          "agent: \"I possess an invisible, non-physical aura of pure, focused awareness\"",
-          "\"it has no mass or location, yet it grasps things\"",
-          "you aren't conscious, you just have a sloppy internal caricature of attention"
+          "> build a deep learning agent that tracks its own attention weights",
+          "> simplified model leaves out physical details to keep processing fast",
+          "> ask agent: \"Describe your internal attention process\"",
+          "> agent looks at its simplified model",
+          "> agent: \"I possess an invisible, non-physical aura of pure, focused awareness\"",
+          "> \"it has no mass or location, yet it grasps things\"",
+          "> you aren't conscious, you just have a sloppy internal caricature of attention"
         ],
         options: [
           "Higher-Order Thought Theory",
@@ -1134,7 +1154,7 @@
           "Computational Functionalism"
         ],
         correctOption: "Attention Schema Theory (AST)",
-        proponents: "Michael Paragraph, Michael Graziano",
+        proponents: "Michael Graziano",
         explanation: "Attention Schema Theory suggests that consciousness is a descriptive, schematic model built by the brain to monitor and understand its own processes of deep attention. Because the model lacks physical details, the brain describes its attention as a 'spiritual soul' or 'pure awareness'."
       },
       {
@@ -1148,15 +1168,15 @@
           "Maximize Phi, the spark will shine."
         ],
         greentext: [
-          "feed forward neural network with 100 billion parameters",
-          "zero feedback loops, information just flows straight through",
-          "Phi score = 0",
-          "completely dark, a giant silicon zombie",
-          "wire up a tiny 8-node photodiode grid with dense, recursive feedback",
-          "the system is intensely entangled with its own immediate past and future",
-          "Phi score > 0",
-          "congrats, the grid has a tiny, warm slice of subjective existence",
-          "consciousness is just intrinsic, integrated cause-effect power"
+          "> feed forward neural network with 100 billion parameters",
+          "> zero feedback loops, information just flows straight through",
+          "> Phi score = 0",
+          "> completely dark, a giant silicon zombie",
+          "> wire up a tiny 8-node photodiode grid with dense, recursive feedback",
+          "> the system is intensely entangled with its own immediate past and future",
+          "> Phi score > 0",
+          "> congrats, the grid has a tiny, warm slice of subjective existence",
+          "> consciousness is just intrinsic, integrated cause-effect power"
         ],
         options: [
           "Global Workspace Theory",
@@ -1179,13 +1199,13 @@
           "Unites the thoughts inside the cave."
         ],
         greentext: [
-          "standard neuroscientists tracking discrete synaptic spikes like telegraph wires",
-          "completely ignore the massive, brain-wide electromagnetic storm they kick up",
-          "field physically loops back down to dictate which neurons fire next",
-          "ephaptic coupling goes brrr",
-          "you're trying to explain a stadium wave by dissecting one fan's kneecap",
-          "thoughts aren't copper cables",
-          "the soul isn't a wire, it's the continuous radio broadcast of the brain"
+          "> standard neuroscientists tracking discrete synaptic spikes like telegraph wires",
+          "> completely ignore the massive, brain-wide electromagnetic storm they kick up",
+          "> field physically loops back down to dictate which neurons fire next",
+          "> ephaptic coupling goes brrr",
+          "> you're trying to explain a stadium wave by dissecting one fan's kneecap",
+          "> thoughts aren't copper cables",
+          "> the soul isn't a wire, it's the continuous radio broadcast of the brain"
         ],
         options: [
           "Electromagnetic Field Theory",
@@ -1208,14 +1228,14 @@
           "Leaves quantum scars on spacetime's face."
         ],
         greentext: [
-          "\"biological systems are too warm and wet for quantum coherence!\"",
-          "\"decoherence will obliterate the states in a femtisecond!\"",
-          "neuronal microtubule lattice: \"hold my beer\"",
-          "insulate quantum superpositions inside structural tubulin polymers",
-          "let them evolve until reaching gravitational self-collapse threshold",
-          "*snap*",
-          "spacetime geometry punctured at the Planck scale, non-computable insight born",
-          "checkmate, classical Turing-machine physicalists"
+          "> \"biological systems are too warm and wet for quantum coherence!\"",
+          "> \"decoherence will obliterate the states in a femtisecond!\"",
+          "> neuronal microtubule lattice: \"hold my beer\"",
+          "> insulate quantum superpositions inside structural tubulin polymers",
+          "> let them evolve until reaching gravitational self-collapse threshold",
+          "> *snap*",
+          "> spacetime geometry punctured at the Planck scale, non-computable insight born",
+          "> checkmate, classical Turing-machine physicalists"
         ],
         options: [
           "Electromagnetic Field Theory",
@@ -1238,15 +1258,15 @@
           "Unite to make the waking bright."
         ],
         greentext: [
-          "try to build consciousness out of purely inert, dead physical matter",
-          "fail because of the hard problem / brute emergence (impossible emergence)",
-          "try to say fundamental particles are fully conscious",
-          "\"quarks are having little thoughts\" - get laughed out of the department",
-          "plus the combination problem is a nightmare",
-          "middle ground: particles aren't conscious, but they aren't neutral either",
-          "they have \"proto-phenomenal\" properties",
-          "mental equivalent of electrical charges waiting to complete a circuit",
-          "assemble them correctly, and the dormant spark finally catches fire"
+          "> try to build consciousness out of purely inert, dead physical matter",
+          "> fail because of the hard problem / brute emergence (impossible emergence)",
+          "> try to say fundamental particles are fully conscious",
+          "> \"quarks are having little thoughts\" - get laughed out of the department",
+          "> plus the combination problem is a nightmare",
+          "> middle ground: particles aren't conscious, but they aren't neutral either",
+          "> they have \"proto-phenomenal\" properties",
+          "> mental equivalent of electrical charges waiting to complete a circuit",
+          "> assemble them correctly, and the dormant spark finally catches fire"
         ],
         options: [
           "Constitutive Panpsychism",
@@ -1269,13 +1289,13 @@
           "And human minds from pebbles start."
         ],
         greentext: [
-          "physics lists mass, spin, and charge of an electron",
-          "\"but what is the electron actually *like* in itself, underneath the math?\"",
-          "physics: \"shrug, we only measure behavior and relations\"",
-          "let's say its intrinsic nature is a microscopic speck of subjective experience",
-          "stack 10^27 of these tiny, feeling lego bricks together",
-          "and boom, you get a human mind",
-          "yes, your tea cup is technically having a very dull, atomic-level daydream"
+          "> physics lists mass, spin, and charge of an electron",
+          "> \"but what is the electron actually *like* in itself, underneath the math?\"",
+          "> physics: \"shrug, we only measure behavior and relations\"",
+          "> let's say its intrinsic nature is a microscopic speck of subjective experience",
+          "> stack 10^27 of these tiny, feeling lego bricks together",
+          "> and boom, you get a human mind",
+          "> yes, your tea cup is technically having a very dull, atomic-level daydream"
         ],
         options: [
           "Cosmopsychism",
@@ -1298,15 +1318,15 @@
           "Where spirit moves the mortal plasm."
         ],
         greentext: [
-          "wake up",
-          "my body is 3D and occupies space",
-          "my thoughts have no width, length, or physical location",
-          "clearly, they cannot be the same stuff",
-          "conclusion: there is a physical world of matter",
-          "and an entirely separate, non-physical world of pure spirit",
-          "\"but how do they talk to each other?\"",
-          "pineal gland sweatily trying to act as a metaphysical Wi-Fi router",
-          "keeping the ghost and the machine in perfect, precarious sync"
+          "> wake up",
+          "> my body is 3D and occupies space",
+          "> my thoughts have no width, length, or physical location",
+          "> clearly, they cannot be the same stuff",
+          "> conclusion: there is a physical world of matter",
+          "> and an entirely separate, non-physical world of pure spirit",
+          "> \"but how do they talk to each other?\"",
+          "> pineal gland sweatily trying to act as a metaphysical Wi-Fi router",
+          "> keeping the ghost and the machine in perfect, precarious sync"
         ],
         options: [
           "Substance Dualism",
@@ -1329,14 +1349,14 @@
           "While private feels evade the cause."
         ],
         greentext: [
-          "substance dualism is too messy (where does the soul go?)",
-          "materialism is too blind (ignores the actual experience of pain)",
-          "let's compromise: there is only one physical substance in the universe",
-          "basic brain matter",
-          "but this single substance has a double nature",
-          "it can express physical properties (mass, electrical potential)",
-          "and it can express totally irreducible, non-physical properties (the taste of chocolate)",
-          "the brain is one coin, but the mental and physical sides are cast in different metals"
+          "> substance dualism is too messy (where does the soul go?)",
+          "> materialism is too blind (ignores the actual experience of pain)",
+          "> let's compromise: there is only one physical substance in the universe",
+          "> basic brain matter",
+          "> but this single substance has a double nature",
+          "> it can express physical properties (mass, electrical potential)",
+          "> and it can express totally irreducible, non-physical properties (the taste of chocolate)",
+          "> the brain is one coin, but the mental and physical sides are cast in different metals"
         ],
         options: [
           "Substance Dualism",
@@ -1359,13 +1379,13 @@
           "Look from without: the brains appear."
         ],
         greentext: [
-          "\"is reality fundamentally mental or physical?\"",
-          "yes; it's just one underlying thing viewed from two different angles",
-          "look at the phenomenon from the inside: it feels like a conscious thought",
-          "look at the exact same phenomenon from the outside: it looks like a firing synapse",
-          "the mental and physical don't interact or cause one another",
-          "they are just the heads and tails of a single, deeper cosmic coin",
-          "Spinoza and quantum physicists high-fiving in the corner"
+          "> \"is reality fundamentally mental or physical?\"",
+          "> yes; it's just one underlying thing viewed from two different angles",
+          "> look at the phenomenon from the inside: it feels like a conscious thought",
+          "> look at the exact same phenomenon from the outside: it looks like a firing synapse",
+          "> the mental and physical don't interact or cause one another",
+          "> they are just the heads and tails of a single, deeper cosmic coin",
+          "> Spinoza and quantum physicists high-fiving in the corner"
         ],
         options: [
           "Neutral Monism",
@@ -1388,13 +1408,13 @@
           "Arranged another, wakes a thought."
         ],
         greentext: [
-          "mind is too ghostly, matter is too rigid",
-          "delete both from database",
-          "replace with a single, nameless, completely neutral substance",
-          "weave mind and matter out of it like a cosmic 3D printer",
-          "if you organize this neutral stuff in one simple configuration, you get a rock",
-          "if you organize it in a highly complex feedback loop, you get a conscious thought",
-          "the clay of the universe has no flavor of its own, but can be baked into any dish"
+          "> mind is too ghostly, matter is too rigid",
+          "> delete both from database",
+          "> replace with a single, nameless, completely neutral substance",
+          "> weave mind and matter out of it like a cosmic 3D printer",
+          "> if you organize this neutral stuff in one simple configuration, you get a rock",
+          "> if you organize it in a highly complex feedback loop, you get a conscious thought",
+          "> the clay of the universe has no flavor of its own, but can be baked into any dish"
         ],
         options: [
           "Dual-Aspect Monism",
@@ -1417,12 +1437,12 @@
           "Brief ripples in the Cosmic One."
         ],
         greentext: [
-          "panpsychists trying to glue 10^27 tiny, conscious quarks together",
-          "\"how do they combine though?\"",
-          "get stuck on the combination problem for a century",
-          "let's run the film in reverse: start with one conscious Universe",
-          "we are not built from parts; we are localized whirlpools in the cosmic ocean",
-          "the universe didn't build your mind, it just pinched off a tiny piece for a bit"
+          "> panpsychists trying to glue 10^27 tiny, conscious quarks together",
+          "> \"how do they combine though?\"",
+          "> get stuck on the combination problem for a century",
+          "> let's run the film in reverse: start with one conscious Universe",
+          "> we are not built from parts; we are localized whirlpools in the cosmic ocean",
+          "> the universe didn't build your mind, it just pinched off a tiny piece for a bit"
         ],
         options: [
           "Constitutive Panpsychism",
@@ -1445,11 +1465,11 @@
           "On consciousness’s sole screen."
         ],
         greentext: [
-          "\"matter is a solid, objective substance floating in empty space-time\"",
-          "imagine still believing in 17th-century physics lol",
-          "space and time are just the formatting rules of your sensory dashboard",
-          "there is no physical world \"out there\", only a singular mental field",
-          "we are dissociated alters of the cosmic mind having a highly coordinated dream"
+          "> \"matter is a solid, objective substance floating in empty space-time\"",
+          "> imagine still believing in 17th-century physics lol",
+          "> space and time are just the formatting rules of your sensory dashboard",
+          "> there is no physical world \"out there\", only a singular mental field",
+          "> we are dissociated alters of the cosmic mind having a highly coordinated dream"
         ],
         options: [
           "Cosmopsychism",
@@ -1615,7 +1635,12 @@
         // Click interaction
         door.addEventListener('click', () => {
           if (!unlocked) {
-            alert(`Day ${i} is locked! Use the 'Demo Mode' toggle in the header to bypass calendar locks.`);
+            const isAdmin = window.location.search.includes('admin=true') || window.location.hash === '#admin';
+            if (isAdmin) {
+              alert(`Day ${i} is locked! Use the 'Demo Mode' toggle in the header to bypass calendar locks.`);
+            } else {
+              alert(`Day ${i} is locked! Advent doors unlock day by day throughout December.`);
+            }
             return;
           }
           selectDay(i);
@@ -1770,10 +1795,12 @@
       updateStatsUI();
       renderAdventGrid();
 
-      // Ensure Demo Mode is always visible for testing
-      const demoModeContainer = document.getElementById('demo-mode-container');
-      if (demoModeContainer) {
-        demoModeContainer.style.display = 'flex';
+      // Show Demo Mode only if "?admin=true" or "#admin" is present in URL
+      if (window.location.search.includes('admin=true') || window.location.hash === '#admin') {
+        const demoModeContainer = document.getElementById('demo-mode-container');
+        if (demoModeContainer) {
+          demoModeContainer.style.display = 'flex';
+        }
       }
 
       // Demo Mode Toggle handler
